@@ -4,7 +4,11 @@
 [extensiondev](http://ted.mielczarek.org/code/mozilla/extensiondev/)
 
 ## Tools
-[komodo-developer-extension](http://komodoide.com/packages/addons/komodo-developer-extension/)
+Compatable with Komodo v9.*
+
+[komodo-developer-extension v1.2.5](http://komodoide.com/packages/addons/komodo-developer-extension/)
+
+[komodo-developer-extension on github](https://github.com/Komodo/developer-extension)
 
 ## Videos
 [Build Production Ready Javascript Apps With Grunt](https://www.youtube.com/watch?v=BpMKxF-HUqA)
