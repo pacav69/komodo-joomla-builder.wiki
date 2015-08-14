@@ -2,22 +2,32 @@
 
 root
 ## chrome.manifest
+
 * content alias
+
 content jphpextgen jar:jphpextgen.jar!/content/
+
 * skin alias
+
 skin jphpextgen classic/1.0 jar:jphpextgen.jar!/skin/
+
 * locale alias
+
 locale jphpextgen en-US jar:jphpextgen.jar!/locale/en-US/
 
 
 * overlay files 
+
 overlay chrome://komodo/content/komodo.xul chrome://jphpextgen/content/jphpextgen_overlay.xul
 overlay chrome://komodo/content/pref/pref-jphp.xul  chrome://jphpextgen/content/pref/pref-jphpOverlay.xul
 
 ## Install.rdf
+
 * user data
 * target application
+
 <code>
+
 <?xml version="1.0"?>
 <RDF xmlns="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
      xmlns:em="http://www.mozilla.org/2004/em-rdf#">
@@ -48,6 +58,7 @@ overlay chrome://komodo/content/pref/pref-jphp.xul  chrome://jphpextgen/content/
         </em:targetApplication>
     </Description>
 </RDF>
+
 </code>
 
 # root/content
@@ -56,20 +67,26 @@ overlay chrome://komodo/content/pref/pref-jphp.xul  chrome://jphpextgen/content/
 contains list of menu selections
 
 <code>
+
     <?xml version="1.0" encoding="utf-8" ?>
+
 </code>
 
 *  Location of language file used with xul 
 
 <code>
+
     <!DOCTYPE overlay SYSTEM "chrome://jphpext/locale/jphpextgen.dtd">
+
 </code>
 
 * location of stylesheets
 
 <code>
+
     <?xml-stylesheet href="chrome://createjphpextproject/skin/komodoOverlay.css" type="text/css" ?>
     <?xml-stylesheet href="chrome://createjphpextproject/skin/hyperlink/cssImagePreview.css" type="text/css" ?>
+
 </code>
 
 * overlay id
@@ -111,7 +128,7 @@ contains list of menu selections
         
 <code>
     
-                    <menuitem id="info" label="About JPHP Tools …" oncommand="window.openDialog('chrome://jphpextgen/content/info/info.xul','Info','chrome,centerscreen,modal');"
+                    <menuitem id="info" label="About JPHP Tools …"     oncommand="window.openDialog('chrome://jphpextgen/content/info/info.xul','Info','chrome,centerscreen,modal');"
                         class="menuitem-iconic" image="chrome://jphpextgen/content/skin/classic/images/information.png"/>
                     <menuseparator />
                     <menuitem id="createJPHPExtProject"
