@@ -1,4 +1,4 @@
-# List of files used in Komodo extension developer
+# List of files used in Komodo extension named jphpextgen
 This is a list of files that are in the jphpextgen extension and a description of their functions.
 
 ## chrome.manifest
