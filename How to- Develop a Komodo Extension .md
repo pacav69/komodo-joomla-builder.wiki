@@ -7,13 +7,32 @@ This document describes how to develop a Komodo Extension
 
 ## Create extension
 
+# Komodo Extension Development Macros
+
 ## Build
 
 ## Build and install
 
 ## Reconfigure
 
+# Komodo Extension Development tools
+
 ## Using the tools
 
-### The xul editor
+### Enable debugging  preferences
 
+### Javascript shell
+
+### Javascript Environment
+
+### Javascript injector
+
+### Pyshell
+
+### HTML Editor
+
+### Xul editor
+
+### Reg Exp Evaluator
+
+### Interactive Xpath Tester
