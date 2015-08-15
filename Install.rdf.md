@@ -1,5 +1,5 @@
 ## Install.rdf
-
+* Located in root
 * user data
 * target application
 
