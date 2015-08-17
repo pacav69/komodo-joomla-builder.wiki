@@ -1,4 +1,4 @@
-# root/content
+# Located in root/content
 
 ## komodoOverlay.xul
 contains list of menu selections
@@ -9,7 +9,7 @@ contains list of menu selections
 
 </code>
 
-*  Location of language file used with xul 
+*  Location of language file used with xul
 
 <code>
 
@@ -29,7 +29,7 @@ contains list of menu selections
 * overlay id
 
 <code>
-    
+
     <overlay id="createjphpextproject" xmlns="http://www.mozilla.org/keymaster/gatekeeper/there.is.only.xul">
 
 </code>
@@ -37,7 +37,7 @@ contains list of menu selections
 * scripts used in xul
 
 <code>
-    
+
     <script type="application/x-javascript;version=1.7" src="chrome://komodo/content/library/encodingmenu.js" />
     <script type="application/x-javascript"             src="chrome://jphpextgen/content/createJPHPExtProject.js" />
     <script type="application/x-javascript"             src="chrome://jphpextgen/content/scripts/statusbar.js" />
@@ -47,24 +47,24 @@ contains list of menu selections
 * menubar
 
 <code>
-    
+
     <menubar id="menubar_main">
-    
+
 </code>
 
 * inserts menu after helpmenu
 
 <code>
-    
+
 		<menu id="jphptools" label="JPHP Tools" insertafter="helpMenu">
 			<menupopup>
-            
+
 </code>
-            
+
 * first menu item about
-        
+
 <code>
-    
+
                     <menuitem id="info" label="About JPHP Tools …"     oncommand="window.openDialog('chrome://jphpextgen/content/info/info.xul','Info','chrome,centerscreen,modal');"
                         class="menuitem-iconic" image="chrome://jphpextgen/content/skin/classic/images/information.png"/>
                     <menuseparator />
@@ -82,14 +82,14 @@ contains list of menu selections
             </menu>
         </menubar>
     </overlay>
-                 
+
 
 </code>
 
 *   draws a line on the menu list
 
 <code>
-    
+
     <menuseparator />
-    
+
 </code>
